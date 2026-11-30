@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Himadree Gallage | Software Engineer</title>
+  <meta name="description" content="Portfolio of Himadree Gallage, Computer Science and Engineering undergraduate at the University of Moratuwa. Software engineering, APIs and AI agents.">
+  <meta property="og:title" content="Himadree Gallage">
+  <meta property="og:description" content="Computer Science and Engineering undergraduate at the University of Moratuwa. Software engineering, APIs and AI agents.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="mark" href="#top" aria-label="Himadree Gallage, back to top"><span class="mark-full">Himadree Gallage</span><span class="mark-short" aria-hidden="true">HG</span></a>
+      <nav aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme" class="theme" type="button" aria-label="Switch between light and dark theme">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <h1>Himadree<br>Gallage</h1>
+          <p class="lead">I build APIs and full-stack products, and I’m researching how to make AI agents safer on the web.</p>
+          <p class="where">Computer Science &amp; Engineering undergraduate, University of Moratuwa. Former software engineering intern at Creative Software.</p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:asankahimadree@gmail.com">Email me</a>
+            <a class="btn" href="https://www.linkedin.com/in/himadree-gallage-4ab6422a4/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/himadreee" target="_blank" rel="noopener">GitHub</a>
+            <!-- When your CV is finished, save it as assets/Himadree-Gallage-CV.pdf and remove these comment marks:
+            <a class="btn" href="assets/Himadree-Gallage-CV.pdf" download>Download CV</a>
+            -->
+          </div>
+        </div>
+        <img class="portrait" src="assets/himadree.jpg" width="640" height="800" alt="Himadree Gallage smiling, in a crimson top" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="wrap sec" id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-head">
+          <h3>Creative Software</h3>
+          <p>Software Engineer Intern</p>
+          <p class="date">May 2026 – Nov 2026</p>
+        </div>
+        <dl class="did">
+          <div><dt>APIs and integrations</dt><dd>Contributed to the design and development of REST APIs and enterprise integration workflows. Handled contract and schema changes while keeping existing integrations backward compatible.</dd></div>
+          <div><dt>Reliability</dt><dd>Implemented database migrations and improved request validation, error handling and API error propagation.</dd></div>
+          <div><dt>Security</dt><dd>Implemented secure handling and masking of personally identifiable information, and resolved vulnerabilities in third-party dependencies.</dd></div>
+          <div><dt>Production and clients</dt><dd>Gained hands-on production monitoring and troubleshooting experience with Rollbar and Grafana. Worked directly with clients to turn business requirements into technical solutions.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="projects">
+      <h2>Projects</h2>
+
+      <article class="feature">
+        <div class="feature-text">
+          <p class="kicker">Event ticketing platform, 2025</p>
+          <h3>EventBn</h3>
+          <p>A team-built platform for discovering events, booking seats and managing attendees, with a Flutter app for ticket buyers and a React dashboard for organizers. It has PayHere payments, dynamic seating maps, email reminders and real-time analytics.</p>
+          <p>When two people want the same seat, a Redis lock decides who gets it. Try the idea on this seat map.</p>
+          <p class="tech">Flutter, React, Node.js, PostgreSQL, Redis</p>
+          <p class="links"><a href="https://github.com/pvnzki/EventBn" target="_blank" rel="noopener">Code<span class="vh"> for EventBn</span></a> <a href="https://www.youtube.com/watch?v=UYjJApPJSrc&amp;t=219s" target="_blank" rel="noopener">Launch video</a></p>
+        </div>
+        <div class="demo">
+          <p class="stage" aria-hidden="true">Stage</p>
+          <div class="seats" id="seats" role="group" aria-label="Seat map demo. Use the arrow keys to move between seats."></div>
+          <p class="legend" aria-hidden="true"><span class="k free">Free</span><span class="k mine">Held by you</span><span class="k other">Held by someone else</span><span class="k sold">Sold</span></p>
+          <p class="status" id="seat-status" role="status">Pick a seat to hold it for 30 seconds.</p>
+          <p class="note">Simplified demo that runs in your browser.</p>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="proj wide">
+          <p class="kicker">Final-year research, May 2026 – present</p>
+          <h3>SafeWeb-MAS</h3>
+          <p>A safe, skill-evolving multi-agent system for autonomous web agents with decision persistence, running on local LLMs.</p>
+          <p class="tech">Python, Qwen3, gpt-oss, Gemma, llama.cpp</p>
+        </article>
+        <article class="proj">
+          <p class="kicker">Core banking system, 2024</p>
+          <h3>Bank Transaction and Loan Processing</h3>
+          <p>Manages accounts, branches, transfers, loans and deposits. Stored procedures, triggers and indexing support ACID compliance.</p>
+          <p class="part"><strong>My part:</strong> authentication, loan processing and fixed deposits.</p>
+          <p class="tech">React, Node.js, MySQL</p>
+          <p class="links"><a href="https://github.com/Kisara-k/bank-sys" target="_blank" rel="noopener">Code<span class="vh"> for the banking system</span></a></p>
+        </article>
+        <article class="proj">
+          <p class="kicker">Hackelite 3.0 team project, 2026</p>
+          <h3>SafeStep</h3>
+          <p>A women’s safety companion for Sri Lanka in Sinhala, Tamil and English, with one-tap SOS, live location sharing, crowd-sourced safety maps and a support chatbot. Built by team Stack Overlords.</p>
+          <p class="tech">React, FastAPI, PostgreSQL, Capacitor</p>
+          <p class="links"><a href="https://github.com/Stack-Overlords-Hackelite-3-0/SafeStep" target="_blank" rel="noopener">Code<span class="vh"> for SafeStep</span></a></p>
+        </article>
+        <article class="proj">
+          <p class="kicker">AI resume screening, 2025</p>
+          <h3>ResumeRover</h3>
+          <p>A microservices platform for AI-powered resume screening, built by several student groups using Agile Scrum.</p>
+          <p class="part"><strong>My part:</strong> the real-time analytics and dashboard subsystem.</p>
+          <p class="tech">React, FastAPI, MongoDB, Plotly</p>
+          <p class="links"><a href="https://github.com/ResumeRover/Main" target="_blank" rel="noopener">Code<span class="vh"> for ResumeRover</span></a></p>
+        </article>
+        <article class="proj">
+          <p class="kicker">Personal finance app, 2025</p>
+          <h3>Budget Tracker</h3>
+          <p>Tracks and categorizes income and expenses, with JWT authentication, interactive charts, date-range filters and monthly spending insights.</p>
+          <p class="tech">React, TypeScript, FastAPI, MongoDB</p>
+          <p class="links"><a href="https://github.com/himadreee/Budget-Tracker" target="_blank" rel="noopener">Code<span class="vh"> for Budget Tracker</span></a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="skills">
+      <div class="wrap sec">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, Java, C++, TypeScript, JavaScript</dd></div>
+          <div><dt>Frameworks</dt><dd>React, Next.js, Node.js, FastAPI, Flask, Flutter</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, SQLite, Redis</dd></div>
+          <div><dt>Fields</dt><dd>Full-stack development, software engineering, large language models, machine learning</dd></div>
+          <div><dt>Cloud and tools</dt><dd>AWS, Git, Rollbar, Grafana</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap sec cols" aria-label="Education and achievements">
+      <div>
+        <h2>Education</h2>
+        <h3>BSc Eng (Hons), Computer Science &amp; Engineering</h3>
+        <p>University of Moratuwa, 2023 – present</p>
+        <p>CGPA 3.45. Dean’s List, Semester 6.</p>
+        <h3 class="gap">Musaeus College, Colombo</h3>
+        <p>G.C.E. A/L 2021: 3 As in Combined Maths, Physics and Chemistry</p>
+        <p>G.C.E. O/L 2017: 9 As</p>
+      </div>
+      <div>
+        <h2>Highlights</h2>
+        <ul class="list">
+          <li>Finalist, Hackelite 3.0 <span>2026</span></li>
+          <li>Finalist, Bashway <span>2026</span></li>
+          <li>Organizing committee, ADScAI Symposium <span>2025</span></li>
+          <li>Company coordinator, CSE Career Fair <span>2025</span></li>
+        </ul>
+        <h2 class="gap-lg">Certifications</h2>
+        <ul class="list">
+          <li><a href="https://www.credly.com/badges/9eeafce3-8624-48d0-ba71-371d2c602fcd/public_url" target="_blank" rel="noopener">AWS Certified Cloud Practitioner</a></li>
+          <li><a href="https://academy.langchain.com/certificates/hu27ofeysp" target="_blank" rel="noopener">Introduction to LangChain, Python</a></li>
+          <li><a href="https://www.credly.com/badges/9cc60912-3235-4750-9373-c22fa943474d" target="_blank" rel="noopener">GitHub Foundations</a></li>
+          <li><a href="https://badges.parchment.com/public/assertions/1uwhsTfkSxyLT3Oe9ZfCSA" target="_blank" rel="noopener">Postman API Fundamentals Student Expert</a></li>
+          <li><a href="https://learn.mongodb.com/c/wjaf3q_TR6-onJijJf9HYg" target="_blank" rel="noopener">Getting Started with MongoDB Atlas</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let’s talk</h2>
+        <p>Email is the best way to reach me.</p>
+        <a class="mail" href="mailto:asankahimadree@gmail.com">asankahimadree@gmail.com</a>
+        <p class="social"><a href="https://www.linkedin.com/in/himadree-gallage-4ab6422a4/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/himadreee" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
