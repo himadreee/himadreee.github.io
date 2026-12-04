@@ -1,10 +1,26 @@
-// Theme switch: follows the device until the visitor chooses.
-document.getElementById("theme").addEventListener("click", () => {
-  const root = document.documentElement;
-  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  root.dataset.theme = dark ? "light" : "dark";
-  try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+// Photo placeholders: if a gallery photo is missing, show a soft placeholder instead.
+document.querySelectorAll(".photo img").forEach((img) => {
+  const fig = img.closest(".photo");
+  const empty = () => {
+    fig.classList.add("empty");
+    fig.dataset.file = img.getAttribute("src");
+    img.remove();
+  };
+  if (img.complete && !img.naturalWidth) empty();
+  else img.addEventListener("error", empty);
 });
+
+// Gentle reveal as sections scroll into view.
+(() => {
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) { items.forEach((el) => el.classList.add("in")); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  items.forEach((el) => io.observe(el));
+})();
+
+document.getElementById("year").textContent = new Date().getFullYear();
 
 // EventBn seat-lock demo: one hold per seat, and holds expire.
 (() => {
