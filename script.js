@@ -1,4 +1,4 @@
-// Photo placeholders: if a gallery photo is missing, show a soft placeholder instead.
+// Photo placeholders: if a photo is missing, show a soft placeholder instead.
 document.querySelectorAll(".photo img").forEach((img) => {
   const fig = img.closest(".photo");
   const empty = () => {
@@ -8,6 +8,27 @@ document.querySelectorAll(".photo img").forEach((img) => {
   };
   if (img.complete && !img.naturalWidth) empty();
   else img.addEventListener("error", empty);
+});
+
+// Internship carousel: one photo at a time, arrows wrap around.
+document.querySelectorAll(".carousel").forEach((box) => {
+  const track = box.querySelector(".slides");
+  const slides = [...track.children];
+  const count = box.querySelector(".count");
+  let i = 0;
+  const show = (n) => {
+    i = (n + slides.length) % slides.length;
+    track.style.transform = `translateX(-${i * 100}%)`;
+    slides.forEach((s, k) => s.setAttribute("aria-hidden", k !== i));
+    count.textContent = `${i + 1} / ${slides.length}`;
+  };
+  box.querySelector(".prev").addEventListener("click", () => show(i - 1));
+  box.querySelector(".next").addEventListener("click", () => show(i + 1));
+  box.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") show(i - 1);
+    if (e.key === "ArrowRight") show(i + 1);
+  });
+  show(0);
 });
 
 // Gentle reveal as sections scroll into view.
